@@ -66,6 +66,8 @@ If you wish to use another tool such as [Etcher](https://www.balena.io/etcher/) 
 
 </span>
 
+**Flashing a USB drive and seeding your own automations in one step:** see [USB-SETUP.md](USB-SETUP.md) for a script that flashes the image to a USB/SD device and pre-loads your `config.json` automations, WiFi credentials, and SSH access before first boot.
+
 ## First Boot / Network Setup
 
 Now that you have flashed your SD card, you can insert it into your Raspberry Pi.
